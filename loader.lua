@@ -1,5 +1,7 @@
 local Games = {
     -- ["1359573625"] = "Deepwoken",
+    ["380704901"] = "Roghoul",
+    ["2644656496"] = "HazeSeas",
 }
 
 local function LoadGame(GameId)
