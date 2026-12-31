@@ -10,6 +10,7 @@ local Games = {
     ["10781131971"] = "AnimalRampage",
     ["10790264741"] = "ColorMix",
     ["10778937218"] = "CrashDownaHill",
+    ["10774764208"] = "AnimePixelLegends",
 }
 
 local function LoadGame(GameId)
