@@ -15,6 +15,7 @@ local Games = {
     ["10790028966"] = "RunaCountry",
     ["601130232"] = "BeeSwarm",
     ["10781594103"] = "DragaZombieHome",
+    ["6701277882"] = "FishIt",
 }
 
 local function LoadGame(GameId)
