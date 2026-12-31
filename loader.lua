@@ -4,6 +4,7 @@ local Games = {
     ["2644656496"] = "HazeSeas",
     ["10131390815"] = "ThrowaCoin",
     ["10774788635"] = "SneakyThief",
+    ["10701622575"] = "StealanAnimePack",
 }
 
 local function LoadGame(GameId)
